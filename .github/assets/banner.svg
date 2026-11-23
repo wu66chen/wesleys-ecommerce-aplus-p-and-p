@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Wesley’s A+ Studio</title>
+  <desc id="desc">Cream editorial cover with a shoe contact print and a product-page layout study.</desc>
+  <rect width="1280" height="320" fill="#f3ecdc"/>
+  <path d="M58 52h718M58 268h718" stroke="#b3a591"/>
+  <text x="60" y="174" font-family="Georgia,'Times New Roman',serif" font-size="79" fill="#392f26">Wesley’s A+ Studio</text>
+  <text x="66" y="229" font-family="system-ui,'Segoe UI',Arial,sans-serif" font-size="27" letter-spacing="2" fill="#644b38">Product photography &amp; page design</text>
+  <g transform="translate(882 55) rotate(-8 85 110)">
+    <rect width="176" height="222" rx="3" fill="#fffaf0" stroke="#b6a78e"/>
+    <rect x="12" y="12" width="152" height="158" fill="#cda97c"/>
+    <path d="M12 136l152-45v79H12z" fill="#c19869"/>
+    <path d="M29 119c4-11 20-14 32-20l22-22 22 5 14 14 18 1 4 18c-11 8-37 12-62 15-20 2-39 3-50-3z" fill="#79573f"/>
+    <path d="M29 124c20 9 80-2 111-12l1 7c-14 7-56 16-84 17-13 0-23-2-29-5z" fill="#423528"/>
+    <path d="M91 84l13 4-3 9-13-4z" fill="none" stroke="#f7e2ba" stroke-width="3"/>
+  </g>
+  <g transform="translate(1031 77) rotate(6 75 95)">
+    <rect width="154" height="196" rx="2" fill="#fcf5e7" stroke="#b6a78e"/>
+    <path d="M14 20h69" stroke="#774c32" stroke-width="6"/>
+    <rect x="14" y="34" width="126" height="58" rx="2" fill="#bc916a"/>
+    <path d="M14 78l61-24 32 10 33-14v42H14z" fill="#9a704f"/>
+    <rect x="14" y="105" width="126" height="13" fill="#655041"/>
+    <path d="M14 129h126m-126 13h126m-126 13h126m-126 13h126" stroke="#d6c3a6" stroke-width="3"/>
+  </g>
+</svg>

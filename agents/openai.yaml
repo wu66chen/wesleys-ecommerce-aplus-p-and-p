@@ -1,0 +1,4 @@
+interface:
+  display_name: "wesley's-ecommerce-aplus-p&p"
+  short_description: "从运营需求和实拍出发，按摄影、版式或移动端交付制作并校验 A+ 素材。"
+  default_prompt: "用 $wesleys-ecommerce-aplus-p-and-p 读取这个项目的需求和参考图，按本轮范围策划并制作 A+。"

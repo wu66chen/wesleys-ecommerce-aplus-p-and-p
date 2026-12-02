@@ -1,4 +1,4 @@
 interface:
   display_name: "wesley's-ecommerce-aplus-p&p"
-  short_description: "从需求表和实拍策划电商 A+，制作模特场景、细节与尺码图、透明标题及移动版。"
+  short_description: "从运营需求做参考式 A+ 整页设计、原模板严格套版，或单独制作摄影与尺码图。"
   default_prompt: "用 $wesleys-ecommerce-aplus-p-and-p 读取这个项目的需求和参考图，按本轮范围策划并制作 A+。"
